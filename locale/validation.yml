@@ -16,6 +16,8 @@ validation:
   boolean: 'El camp :attribute només pot contenir els valors booleans de CERT o FALS.'
   distinct: 'El camp :attribute conté un valor duplicat.'
   exists: ':attribute és una selecció invàlida.'
+  file_too_large: ':attribute és massa llarg.'
+  file_upload_failed: ':attribute no s''ha pogut pujar.'
   filled: 'Cal que el camp :attribute contingui algun valor.'
   in: ':attribute és una selecció invàlida.'
   not_in: ':attribute és una selecció invàlida.'
